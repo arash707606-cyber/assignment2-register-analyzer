@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.lst
+*.log
+*.tmp
+*.bak
+*.asm~
+build/
+.DS_Store
+Thumbs.db
